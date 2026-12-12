@@ -49,7 +49,7 @@ inside of a single stream guarantee that they will be executed one after the oth
 However, kernels launched in different streams have no guarantee of execution order, their execution
 may be interleaved and kernels are likely to be launched concurrently on the GPU.
 
-![](../../assets/streams.svg)
+![](../assets/streams.svg)
 
 Therefore, it is undefined behavior to write to the same memory location in kernels executed in different
 streams without synchronization.
