@@ -10,7 +10,7 @@
 - [Layout](#layout)
 - [Acceleration Structures](#acceleration-structures)
     - [SBT Instance Offset](#sbt-instance-offset)
-    - [SBT Geometry-AS Offset](#sbt-geometry-as-offset)
+    - [SBT Geometry-AS Index](#sbt-geometry-as-index)
     - [SBT Trace Offset](#sbt-trace-offset)
     - [SBT Trace Stride](#sbt-trace-stride)
     - [Example SBT For a Scene](#example-sbt-for-a-scene)
